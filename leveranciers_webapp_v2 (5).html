@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voor leveranciers · Maak CO₂-data zichtbaar | Rensa</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #FAF7F2;
+  --paper-warm: #F3EDE3;
+  --ink: #1A1715;
+  --ink-soft: #4A4338;
+  --ink-mute: #8A8278;
+  --rule: #D9D2C5;
+  --red: #C73E1D;
+  --red-deep: #9B2F15;
+  --green: #3D6B4A;
+  --green-soft: #E8EFE9;
+  --amber: #B8741A;
+  --amber-soft: #F5EBD9;
+  --display: 'Fraunces', Georgia, serif;
+  --body: 'Inter', -apple-system, system-ui, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--body);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============ NAV ============ */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 247, 242, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--rule);
+}
+.topnav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.brand {
+  font-family: var(--display);
+  font-size: 17px;
+  font-weight: 500;
+  font-variation-settings: "opsz" 30;
+  letter-spacing: -0.01em;
+}
+.brand em { color: var(--red); font-style: italic; }
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.nav-links a {
+  color: inherit;
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s;
+}
+.nav-links a:hover { color: var(--red); border-color: var(--red); }
+.nav-cta {
+  font-family: var(--body);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 18px;
+  background: var(--ink);
+  color: var(--paper);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.nav-cta:hover { background: var(--red); }
+
+/* ============ LAYOUT ============ */
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+
+.section {
+  padding: 120px 0;
+  border-top: 1px solid var(--rule);
+}
+.section:first-of-type { border-top: none; }
+
+.eyebrow {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--red);
+}
+
+.section-title {
+  font-family: var(--display);
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 350;
+  font-variation-settings: "opsz" 144;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin-bottom: 28px;
+  max-width: 880px;
+}
+.section-title em {
+  font-style: italic;
+  color: var(--red);
+  font-weight: 350;
+}
+
+.section-lead {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 350;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  max-width: 720px;
+  margin-bottom: 64px;
+}
+
+/* ============ HERO ============ */
+.hero {
+  padding: 80px 0 120px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 80px;
+  align-items: end;
+}
+.hero-meta {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hero-meta-dot {
+  width: 7px; height: 7px;
+  background: var(--red);
+  border-radius: 50%;
+  display: inline-block;
+}
+.hero-title {
+  font-family: var(--body);
+  font-size: clamp(40px, 6vw, 80px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin-bottom: 36px;
+  color: var(--ink);
+}
+.hero-title em {
+  font-style: normal;
+  color: var(--red);
+  font-weight: 700;
+}
+.hero-sub {
+  font-family: var(--body);
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: 580px;
+  margin-bottom: 44px;
+}
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 32px;
+  background: var(--ink);
+  color: var(--paper);
+  border: none;
+  border-radius: 999px;
+  font-family: var(--body);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s;
+}
+.hero-cta:hover {
+  background: var(--red);
+  transform: translateY(-2px);
+}
+.hero-cta svg { width: 18px; height: 18px; }
+
+.hero-aside {
+  border-left: 2px solid var(--ink);
+  padding: 12px 0 12px 36px;
+}
+.hero-aside-tag {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 16px;
+}
+.hero-aside-text {
+  font-family: var(--display);
+  font-size: 21px;
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.35;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.hero-aside-src {
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-mute);
+  letter-spacing: 0.05em;
+}
+
+/* ============ REDENEN GRID ============ */
+.redenen {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.reden-cell {
+  background: var(--paper);
+  padding: 36px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: background 0.25s;
+}
+.reden-cell:hover { background: var(--paper-warm); }
+.reden-icon {
+  width: 36px;
+  height: 36px;
+  color: var(--red);
+}
+.reden-num {
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-mute);
+  font-style: italic;
+}
+.reden-cell h3 {
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 450;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin-bottom: 6px;
+}
+.reden-cell p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/* ============ KLANTSTEMMEN ============ */
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 48px;
+}
+.qcard {
+  background: var(--paper-warm);
+  padding: 44px 40px 36px;
+  position: relative;
+  border-radius: 2px;
+}
+.qcard::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 56px;
+  height: 3px;
+  background: var(--red);
+}
+.qcard-num {
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--red);
+  letter-spacing: 0.05em;
+  margin-bottom: 24px;
+}
+.qcard-text {
+  font-family: var(--display);
+  font-size: 23px;
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+  margin-bottom: 28px;
+}
+.qcard-src {
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.qcard-src::before {
+  content: "";
+  width: 14px;
+  height: 1px;
+  background: var(--ink-mute);
+}
+
+/* ============ BEGRIPPEN ============ */
+.begrippen {
+  border-top: 2px solid var(--ink);
+}
+.begrip {
+  border-bottom: 1px solid var(--rule);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.begrip:hover { background: rgba(199, 62, 29, 0.025); }
+.begrip-head {
+  display: grid;
+  grid-template-columns: 80px 1fr auto auto;
+  gap: 32px;
+  align-items: center;
+  padding: 28px 0;
+}
+.begrip-num {
+  font-family: var(--display);
+  font-size: 14px;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--ink-mute);
+  letter-spacing: 0.05em;
+}
+.begrip-term {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 400;
+  font-variation-settings: "opsz" 60;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.begrip-pill {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 6px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+}
+.begrip-toggle {
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 300;
+  color: var(--red);
+  width: 28px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.begrip.open .begrip-toggle { transform: rotate(45deg); }
+.begrip-body {
+  display: none;
+  padding: 0 0 36px 112px;
+  max-width: 880px;
+}
+.begrip.open .begrip-body { display: block; }
+.begrip-def {
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 400;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.45;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.begrip-why {
+  font-family: var(--body);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  padding: 18px 22px;
+  background: var(--paper-warm);
+  border-left: 2px solid var(--red);
+  border-radius: 0 4px 4px 0;
+}
+.begrip-why strong {
+  font-weight: 600;
+  color: var(--ink);
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ============ DE KLOOF ============ */
+.kloof {
+  background: var(--ink);
+  color: var(--paper);
+  margin: 0 -48px;
+  padding: 120px 48px;
+}
+.kloof-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.kloof .eyebrow { color: #E89A82; }
+.kloof .eyebrow::before { background: #E89A82; }
+.kloof .section-title { color: var(--paper); }
+.kloof .section-title em { color: #E89A82; }
+.kloof .section-lead { color: rgba(250, 247, 242, 0.75); }
+
+.bars {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.bar-row {
+  display: grid;
+  grid-template-columns: 260px 1fr 80px;
+  gap: 32px;
+  align-items: center;
+}
+.bar-label {
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 450;
+  font-variation-settings: "opsz" 60;
+  letter-spacing: -0.01em;
+}
+.bar-track {
+  background: rgba(250, 247, 242, 0.08);
+  height: 22px;
+  position: relative;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: var(--paper);
+  position: relative;
+}
+.bar-fill.red { background: #E89A82; }
+.bar-fill.muted { background: rgba(250, 247, 242, 0.45); }
+.bar-fill.dim { background: rgba(250, 247, 242, 0.25); }
+.bar-pct {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: "opsz" 60;
+  text-align: right;
+}
+.kloof-caption {
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(250, 247, 242, 0.18);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+}
+.kloof-caption p {
+  font-family: var(--display);
+  font-size: 17px;
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.45;
+  color: rgba(250, 247, 242, 0.85);
+}
+.kloof-caption strong {
+  font-weight: 500;
+  color: var(--paper);
+  font-style: normal;
+}
+
+/* ============ MARKTDRUK ============ */
+.markt-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 56px;
+}
+.markt-cell {
+  background: var(--paper);
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: background 0.25s;
+}
+.markt-cell:hover { background: var(--paper-warm); }
+.markt-cell-tag {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.markt-cell h4 {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 450;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.markt-cell p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.risico {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 56px 56px;
+  border-radius: 2px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.risico-mark {
+  font-family: var(--display);
+  font-size: 80px;
+  font-weight: 300;
+  font-style: italic;
+  font-variation-settings: "opsz" 144;
+  color: #E89A82;
+  line-height: 0.8;
+}
+.risico-tag {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #E89A82;
+  margin-bottom: 16px;
+}
+.risico-text {
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 350;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+.risico-text strong {
+  font-weight: 500;
+  color: #E89A82;
+}
+
+/* ============ ACTIES ============ */
+.actie-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+}
+.actie {
+  padding: 36px 40px 36px 0;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.actie:nth-child(odd) { padding-right: 64px; }
+.actie:nth-child(even) { padding-left: 64px; border-left: 1px solid var(--rule); }
+.actie-num {
+  font-family: var(--display);
+  font-size: 38px;
+  font-weight: 350;
+  font-variation-settings: "opsz" 144;
+  color: var(--red);
+  line-height: 1;
+  font-style: italic;
+}
+.actie h4 {
+  font-family: var(--display);
+  font-size: 21px;
+  font-weight: 450;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.actie p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+/* ============ TWEE ROUTES ============ */
+.routes-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--rule);
+}
+.route-tab {
+  flex: 1;
+  padding: 32px 36px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+  font-family: inherit;
+  color: var(--ink-mute);
+}
+.route-tab.active {
+  border-bottom-color: var(--red);
+  color: var(--ink);
+}
+.route-tab-label {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  color: var(--red);
+}
+.route-tab.active .route-tab-label { color: var(--red); }
+.route-tab-title {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 450;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.route-panel {
+  display: none;
+  padding: 56px 0 0;
+}
+.route-panel.active { display: block; }
+.route-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.route-intro h4 {
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 400;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin-bottom: 20px;
+}
+.route-intro p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+}
+.route-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--rule);
+}
+.route-step {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.route-step-marker {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--green-soft);
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+.route-step-marker svg { width: 12px; height: 12px; }
+.route-panel[data-route="B"] .route-step-marker {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+.route-step-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.route-step-text strong {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--ink);
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* ============ WAT HET OPLEVERT ============ */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px 56px;
+}
+.benefit {
+  padding-top: 28px;
+  border-top: 2px solid var(--ink);
+}
+.benefit-tag {
+  font-family: var(--display);
+  font-size: 13px;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--red);
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+}
+.benefit h4 {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 450;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: 12px;
+}
+.benefit p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+/* ============ CTA CLOSE ============ */
+.close {
+  background: var(--paper-warm);
+  margin: 0 -48px;
+  padding: 140px 48px;
+  text-align: center;
+}
+.close-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.close-title {
+  font-family: var(--display);
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 300;
+  font-variation-settings: "opsz" 144;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 36px;
+}
+.close-title em { font-style: italic; color: var(--red); }
+.close-sub {
+  font-family: var(--display);
+  font-size: 20px;
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: "opsz" 60;
+  color: var(--ink-soft);
+  line-height: 1.45;
+  margin-bottom: 56px;
+}
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 28px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  font-family: var(--body);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.cta-btn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.cta-btn.primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+.cta-btn.primary:hover {
+  background: var(--red);
+  border-color: var(--red);
+}
+.cta-btn svg { width: 16px; height: 16px; }
+
+/* ============ FOOTER ============ */
+.footer {
+  padding: 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--ink-mute);
+  border-top: 1px solid var(--rule);
+}
+.footer a {
+  color: var(--red);
+  text-decoration: none;
+}
+.footer a:hover { color: var(--red-deep); }
+
+/* ============ MOBILE ============ */
+@media (max-width: 900px) {
+  .topnav-inner { padding: 14px 24px; }
+  .nav-links { display: none; }
+  .wrap { padding: 0 24px; }
+  .section { padding: 80px 0; }
+  .hero { padding: 56px 0 80px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 56px; }
+  .hero-aside { border-left: none; border-top: 2px solid var(--ink); padding: 24px 0 0 0; }
+  .redenen { grid-template-columns: 1fr; }
+  .quotes { grid-template-columns: 1fr; gap: 32px; }
+  .qcard { padding: 32px 28px; }
+  .qcard-text { font-size: 19px; }
+  .begrip-head { grid-template-columns: 40px 1fr auto; gap: 16px; padding: 22px 0; }
+  .begrip-pill { display: none; }
+  .begrip-term { font-size: 22px; }
+  .begrip-body { padding: 0 0 28px 56px; }
+  .kloof { padding: 80px 24px; margin: 0 -24px; }
+  .bar-row { grid-template-columns: 1fr; gap: 8px; }
+  .bar-label { font-size: 15px; }
+  .bar-pct { text-align: left; font-size: 18px; }
+  .kloof-caption { grid-template-columns: 1fr; gap: 24px; }
+  .actie-list { grid-template-columns: 1fr; }
+  .markt-grid { grid-template-columns: 1fr; }
+  .risico { grid-template-columns: 1fr; padding: 36px 28px; gap: 20px; }
+  .risico-mark { font-size: 56px; }
+  .risico-text { font-size: 21px; }
+  .actie, .actie:nth-child(odd), .actie:nth-child(even) {
+    padding: 28px 0;
+    border-left: none;
+  }
+  .routes-tabs { flex-direction: column; }
+  .route-tab { padding: 22px 24px; }
+  .route-content { grid-template-columns: 1fr; gap: 40px; }
+  .benefits { grid-template-columns: 1fr; gap: 36px; }
+  .close { padding: 80px 24px; margin: 0 -24px; }
+  .cta-buttons { flex-direction: column; align-items: stretch; }
+  .cta-btn { justify-content: center; }
+  .footer { flex-direction: column; gap: 16px; padding: 32px 24px; text-align: center; }
+}
+
+/* ============ ANIMATIONS ============ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.hero-meta, .hero-title, .hero-sub, .hero-cta {
+  animation: fadeUp 0.7s cubic-bezier(0.2, 0.6, 0.2, 1) backwards;
+}
+.hero-meta  { animation-delay: 0.05s; }
+.hero-title { animation-delay: 0.15s; }
+.hero-sub   { animation-delay: 0.3s; }
+.hero-cta   { animation-delay: 0.45s; }
+.hero-aside { animation: fadeUp 0.9s cubic-bezier(0.2, 0.6, 0.2, 1) 0.55s backwards; }
+
+@keyframes barGrow {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+.bar-fill {
+  transform-origin: left;
+  animation: barGrow 1.2s cubic-bezier(0.2, 0.6, 0.2, 1) backwards;
+}
+.bar-row:nth-child(1) .bar-fill { animation-delay: 0.1s; }
+.bar-row:nth-child(2) .bar-fill { animation-delay: 0.25s; }
+.bar-row:nth-child(3) .bar-fill { animation-delay: 0.4s; }
+.bar-row:nth-child(4) .bar-fill { animation-delay: 0.55s; }
+</style>
+</head>
+<body>
+
+<!-- =================== TOP NAV =================== -->
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="brand">Rensa <em>×</em> Leveranciers</div>
+    <div class="nav-links">
+      <a href="#waarom">Waarom nu</a>
+      <a href="#markt">De markt</a>
+      <a href="#klanten">Klantvraag</a>
+      <a href="#begrippen">Begrippen</a>
+      <a href="#kloof">De kloof</a>
+      <a href="#routes">Wat te doen</a>
+    </div>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </div>
+</nav>
+
+<!-- =================== HERO =================== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-meta">
+      <span class="hero-meta-dot"></span> Voor leveranciers en fabrikanten · Installatietechniek
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1 class="hero-title">Maak CO₂-data<br>zichtbaar waar klanten <em>keuzes maken</em>.</h1>
+        <p class="hero-sub">Klanten vragen steeds vaker om betrouwbare productdata. Als leverancier speel je een belangrijke rol in het beschikbaar maken van deze informatie.</p>
+        <a href="#waarom" class="hero-cta">
+          Ontdek wat dit voor jou betekent
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+      <aside class="hero-aside">
+        <div class="hero-aside-tag">Wat een grote installateur zegt</div>
+        <p class="hero-aside-text">De groothandel moet eigenlijk de CO₂-data beter inzichtelijk maken. Daar zit jullie kracht.</p>
+        <div class="hero-aside-src">Grote installateur · Utiliteit</div>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<!-- =================== INTRO =================== -->
+<section class="section" id="intro">
+  <div class="wrap">
+    <div class="eyebrow">Waar dit vandaan komt</div>
+    <p style="font-family: var(--display); font-size: clamp(23px, 3vw, 31px); font-weight: 350; font-variation-settings: 'opsz' 144; line-height: 1.4; letter-spacing: -0.015em; color: var(--ink); max-width: 920px;">Als groothandel zijn wij actief bezig met de vraag hoe we CO₂-data beter inzichtelijk kunnen maken voor onze klanten. Op dit moment halen we die data rechtstreeks uit 2BA en tonen we die als losse PDF's op onze website, onder de productinformatie. Ons doel is om dat overzichtelijker te maken, bijvoorbeeld via een onafhankelijke gecertificeerde partij of een andere route, en daarbij als groothandel zelf volkomen <em style="font-style: italic; color: var(--red);">neutraal</em> te blijven.</p>
+  </div>
+</section>
+
+<!-- =================== WAAROM NU =================== -->
+<section class="section" id="waarom">
+  <div class="wrap">
+    <div class="eyebrow">Waarom nu</div>
+    <h2 class="section-title">Geen toekomstthema meer, een vraag van <em>vandaag</em>.</h2>
+    <p class="section-lead">Klanten van Rensa, en dan vooral de grotere installateurs, krijgen vanuit meerdere kanten de vraag om CO₂- en milieuproductdata. Wachten tot dit verplicht wordt is geen optie meer, want het is al begonnen.</p>
+  </div>
+
+  <div class="redenen">
+    <div class="reden-cell">
+      <svg class="reden-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+      <div class="reden-num">01</div>
+      <h3>Aanbestedingen</h3>
+      <p>Steeds vaker een gunningscriterium of vereiste in tenderdossiers, niet meer een pluspunt.</p>
+    </div>
+    <div class="reden-cell">
+      <svg class="reden-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 6-6"/></svg>
+      <div class="reden-num">02</div>
+      <h3>Duurzaamheidsrapportages</h3>
+      <p>CSRD-plichtige klanten hebben productdata nodig voor hun eigen Scope 3-verantwoording.</p>
+    </div>
+    <div class="reden-cell">
+      <svg class="reden-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      <div class="reden-num">03</div>
+      <h3>Projectkeuzes</h3>
+      <p>Bij utiliteits- en woningbouwprojecten weegt klimaatimpact mee in productselecties.</p>
+    </div>
+    <div class="reden-cell">
+      <svg class="reden-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M21 3l-7 7"/><path d="M8 21H3v-5"/><path d="M3 21l7-7"/></svg>
+      <div class="reden-num">04</div>
+      <h3>Productvergelijking</h3>
+      <p>Inkopers willen producten naast elkaar leggen op CO₂-waarde, niet alleen op prijs en techniek.</p>
+    </div>
+    <div class="reden-cell">
+      <svg class="reden-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <div class="reden-num">05</div>
+      <h3>Opdrachtgevervragen</h3>
+      <p>Bouwers en eindklanten stellen vragen die installateurs alleen kunnen beantwoorden mét data.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== MARKTDRUK =================== -->
+<section class="section" id="markt">
+  <div class="wrap">
+    <div class="eyebrow">De markt beweegt al</div>
+    <h2 class="section-title">Het gat wordt gevuld, met of zonder <em>jou</em>.</h2>
+    <p class="section-lead">Dit is geen vraag die over een paar jaar misschien komt. Rensa is niet de enige die er mee bezig is, en de eerste keuzes worden nu al gemaakt. De leveranciers die hun data op orde hebben, zijn straks de leveranciers die bovenaan staan.</p>
+
+    <div class="markt-grid">
+      <div class="markt-cell">
+        <div class="markt-cell-tag">Concurrentie</div>
+        <h4>Andere groothandels rollen al uit</h4>
+        <p>In de branche zijn vergelijkbare initiatieven al actief, zoals Carbon Tracker bij Rexel en een EPD-partnership tussen Technische Unie en Schneider. Dit wordt de norm, geen uitzondering.</p>
+      </div>
+      <div class="markt-cell">
+        <div class="markt-cell-tag">Ketenstandaard</div>
+        <h4>De hele sector schuift dezelfde kant op</h4>
+        <p>Techniek Nederland stuurt aan op een gezamenlijke ketenstandaard via 2BA, gedragen door meerdere groothandels. Dit wordt geen losse vraag van één afnemer, maar de manier waarop de markt productdata gaat uitwisselen.</p>
+      </div>
+      <div class="markt-cell">
+        <div class="markt-cell-tag">Klantkeuze</div>
+        <h4>De eerste grote klanten kiezen nu</h4>
+        <p>Grote installateurs maken al keuzes op basis van databeschikbaarheid. Wie te laat is, mist de aansluiting bij precies de klanten die nu het hardst groeien op duurzaamheid.</p>
+      </div>
+    </div>
+
+    <div class="risico">
+      <div class="risico-mark">!</div>
+      <div>
+        <div class="risico-tag">Wat stilzitten je kost</div>
+        <p class="risico-text">Lever je zelf geen data, dan vult de markt het gat met een <strong>generiek branchegemiddelde</strong>. Jouw product wordt dan afgerekend op dat gemiddelde, ook als het in werkelijkheid schoner presteert. De enige manier om je eigen voorsprong zichtbaar te maken, is je eigen data aanleveren.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== KLANTSTEMMEN =================== -->
+<section class="section" id="klanten">
+  <div class="wrap">
+    <div class="eyebrow">Wat klanten aangeven</div>
+    <h2 class="section-title">Dit horen wij van <em>grote installateurs</em>.</h2>
+    <p class="section-lead">Vier inzichten uit klantgesprekken die Rensa de afgelopen maanden voerde. De boodschap was opvallend consistent, ondanks verschillen in omvang en specialisatie.</p>
+
+    <div class="quotes">
+      <div class="qcard">
+        <div class="qcard-num">Inzicht 01</div>
+        <p class="qcard-text">Wij willen producten kunnen vergelijken op klimaatimpact, niet alleen op prijs of technische specificaties.</p>
+        <div class="qcard-src">Grote installateur · Utiliteit</div>
+      </div>
+      <div class="qcard">
+        <div class="qcard-num">Inzicht 02</div>
+        <p class="qcard-text">Data moet beschikbaar zijn in het aankoopproces, niet als losse PDF die we apart moeten opzoeken.</p>
+        <div class="qcard-src">Inkooporganisatie · Woningbouw</div>
+      </div>
+      <div class="qcard">
+        <div class="qcard-num">Inzicht 03</div>
+        <p class="qcard-text">Bij grote projecten is handmatig zoeken naar EPD's per artikel praktisch niet werkbaar.</p>
+        <div class="qcard-src">Grote installateur · Key account</div>
+      </div>
+      <div class="qcard">
+        <div class="qcard-num">Inzicht 04</div>
+        <p class="qcard-text">De groothandel moet helpen om deze data inzichtelijk te maken, daar zit een grote rol voor jullie.</p>
+        <div class="qcard-src">Sustainability officer · Enterprise</div>
+      </div>
+    </div>
+
+    <div style="margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--rule);">
+      <div style="font-family: var(--body); font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 14px;">Klanten die meewerkten aan dit onderzoek</div>
+      <p style="font-family: var(--display); font-size: 18px; font-weight: 350; font-variation-settings: 'opsz' 60; line-height: 1.5; color: var(--ink-soft); max-width: 820px;">Deze inzichten komen uit gesprekken met onder meer CroonWolter&amp;dros, Binx, Linthorst, VDK Groep, Van der Sluis, INKA en DGC, aangevuld met branchevereniging Techniek Nederland.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== BEGRIPPEN =================== -->
+<section class="section" id="begrippen">
+  <div class="wrap">
+    <div class="eyebrow">Begrippen eenvoudig uitgelegd</div>
+    <h2 class="section-title">Wat betekenen al die <em>termen</em> eigenlijk?</h2>
+    <p class="section-lead">Korte uitleg per begrip, met telkens waarom het voor jou als leverancier relevant is. Klik open om uit te klappen.</p>
+
+    <div class="begrippen" id="begrippen-list">
+
+      <div class="begrip" onclick="toggleBegrip(this)">
+        <div class="begrip-head">
+          <div class="begrip-num">01</div>
+          <div class="begrip-term">CO₂-data</div>
+          <div class="begrip-pill">Productdata</div>
+          <div class="begrip-toggle">+</div>
+        </div>
+        <div class="begrip-body">
+          <p class="begrip-def">Cijfers over de hoeveelheid CO₂ die vrijkomt bij het maken, transporteren, gebruiken en verwerken van een product. Vaak uitgedrukt in kg CO₂-equivalent per stuk.</p>
+          <div class="begrip-why"><strong>Waarom relevant voor jou</strong>Klanten vragen hier direct naar voor hun eigen rapportage. Zonder cijfers kan een installateur jouw product niet meenemen in een vergelijking, ook al is het duurzamer dan een alternatief.</div>
+        </div>
+      </div>
+
+      <div class="begrip" onclick="toggleBegrip(this)">
+        <div class="begrip-head">
+          <div class="begrip-num">02</div>
+          <div class="begrip-term">LCA</div>
+          <div class="begrip-pill">Methode</div>
+          <div class="begrip-toggle">+</div>
+        </div>
+        <div class="begrip-body">
+          <p class="begrip-def">Life Cycle Assessment. Een berekening van de milieu-impact van een product over de hele levensduur: grondstoffen, productie, transport, gebruik en verwerking aan het eind.</p>
+          <div class="begrip-why"><strong>Waarom relevant voor jou</strong>Een LCA is de onderbouwing achter de CO₂-cijfers die je deelt. Hoe transparanter de LCA, hoe meer vertrouwen klanten hebben in de getallen.</div>
+        </div>
+      </div>
+
+      <div class="begrip" onclick="toggleBegrip(this)">
+        <div class="begrip-head">
+          <div class="begrip-num">03</div>
+          <div class="begrip-term">EPD</div>
+          <div class="begrip-pill">Document</div>
+          <div class="begrip-toggle">+</div>
+        </div>
+        <div class="begrip-body">
+          <p class="begrip-def">Environmental Product Declaration. Een gestandaardiseerd document met milieu-informatie over een product, gebaseerd op een LCA en geverifieerd door een derde partij.</p>
+          <div class="begrip-why"><strong>Waarom relevant voor jou</strong>Een EPD is de internationaal erkende vorm waarin klanten productdata willen ontvangen. Het is herleidbaar, vergelijkbaar en geverifieerd, drie eisen die in tenders steeds vaker letterlijk worden gesteld.</div>
+        </div>
+      </div>
+
+      <div class="begrip" onclick="toggleBegrip(this)">
+        <div class="begrip-head">
+          <div class="begrip-num">04</div>
+          <div class="begrip-term">2BA</div>
+          <div class="begrip-pill">Dataplatform</div>
+          <div class="begrip-toggle">+</div>
+        </div>
+        <div class="begrip-body">
+          <p class="begrip-def">De centrale databank voor productinformatie in de Nederlandse installatiebranche. Hier kunnen fabrikanten artikeldata, prijzen en milieu-informatie uniform aanleveren.</p>
+          <div class="begrip-why"><strong>Waarom relevant voor jou</strong>Wanneer je data via 2BA aanlevert, komt deze automatisch beschikbaar bij Rensa én bij andere groothandels en klanten die op 2BA aangesloten zijn. Eén keer goed aanleveren in plaats van iedere afnemer apart bedienen.</div>
+        </div>
+      </div>
+
+      <div class="begrip" onclick="toggleBegrip(this)">
+        <div class="begrip-head">
+          <div class="begrip-num">05</div>
+          <div class="begrip-term">A1-A3</div>
+          <div class="begrip-pill">Levenscyclusfase</div>
+          <div class="begrip-toggle">+</div>
+        </div>
+        <div class="begrip-body">
+          <p class="begrip-def">De productiefase: grondstoffen winnen (A1), transport naar de fabriek (A2) en productie zelf (A3). Vaak het meest gerapporteerde stuk van een EPD.</p>
+          <div class="begrip-why"><strong>Waarom relevant voor jou</strong>Veel klanten beginnen hun vergelijking bij A1-A3 omdat deze data het breedst beschikbaar is. Zorg dat je deze fase in elk geval helder hebt voordat je naar verdere fases kijkt.</div>
+        </div>
+      </div>
+
+      <div class="begrip" onclick="toggleBegrip(this)">
+        <div class="begrip-head">
+          <div class="begrip-num">06</div>
+          <div class="begrip-term">B6</div>
+          <div class="begrip-pill">Gebruiksfase</div>
+          <div class="begrip-toggle">+</div>
+        </div>
+        <div class="begrip-body">
+          <p class="begrip-def">De fase waarin het product energie verbruikt tijdens gebruik. Voor verwarmings- en ventilatieproducten zit hier vaak het grootste deel van de footprint.</p>
+          <div class="begrip-why"><strong>Waarom relevant voor jou</strong>Voor installatietechniek is B6 vaak doorslaggevender dan A1-A3. Een product dat in productie wat extra CO₂ kost maar in gebruik veel zuiniger is, kan over de levensduur veel duurzamer uitpakken.</div>
+        </div>
+      </div>
+
+      <div class="begrip" onclick="toggleBegrip(this)">
+        <div class="begrip-head">
+          <div class="begrip-num">07</div>
+          <div class="begrip-term">Servicelife</div>
+          <div class="begrip-pill">Levensduur</div>
+          <div class="begrip-toggle">+</div>
+        </div>
+        <div class="begrip-body">
+          <p class="begrip-def">De technische of economische levensduur waarover een product gebruikt en gerapporteerd wordt. Zonder deze waarde is een CO₂-cijfer niet vergelijkbaar.</p>
+          <div class="begrip-why"><strong>Waarom relevant voor jou</strong>10 kg CO₂ over 10 jaar is iets heel anders dan 10 kg CO₂ over 50 jaar. Vermeld de gehanteerde levensduur expliciet bij je data, anders kunnen klanten geen eerlijke vergelijking maken.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =================== DE KLOOF =================== -->
+<section class="kloof" id="kloof">
+  <div class="kloof-wrap">
+    <div class="eyebrow">Vraag versus aanbod</div>
+    <h2 class="section-title">De klantvraag groeit harder dan <em>het beschikbare aanbod</em>.</h2>
+    <p class="section-lead">Dit is geen aanname. Uit Rensa's eigen assortimentsdata blijkt hoe groot het gat is tussen de groeiende klantvraag en wat er daadwerkelijk aan onderbouwde data beschikbaar is.</p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; margin: 40px 0 10px;">
+      <div style="flex: 1 1 320px;">
+        <div style="font-family: var(--display); font-weight: 300; font-size: clamp(66px, 11vw, 120px); line-height: 0.88; color: var(--red); letter-spacing: -0.02em;">90%+</div>
+        <div style="font-family: var(--body); font-size: 17px; line-height: 1.5; color: var(--ink); max-width: 380px; margin-top: 16px;">van het actieve Rensa-assortiment heeft op dit moment <strong>nog geen EPD- of LCA-waarde</strong> beschikbaar.</div>
+      </div>
+      <div style="flex: 1 1 240px; display: flex; gap: 36px;">
+        <div>
+          <div style="font-family: var(--display); font-weight: 350; font-size: 46px; color: var(--ink); line-height: 1;">8,6%</div>
+          <div style="font-family: var(--body); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-mute); margin-top: 10px;">EPD-dekking</div>
+        </div>
+        <div>
+          <div style="font-family: var(--display); font-weight: 350; font-size: 46px; color: var(--ink); line-height: 1;">5,0%</div>
+          <div style="font-family: var(--body); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-mute); margin-top: 10px;">LCA-dekking</div>
+        </div>
+      </div>
+    </div>
+    <div style="font-family: var(--body); font-size: 12px; color: var(--ink-mute); margin-bottom: 6px;">Bron: Rensa-assortimentsdata, actieve artikelen.</div>
+
+    <div class="kloof-caption">
+      <p><strong>Het gat zit niet bij de klant.</strong> De vraag is duidelijk en groeit. Het gat zit tussen wat leveranciers in huis hebben en wat er bij de klant terechtkomt op het moment van keuze.</p>
+      <p><strong>Hier ligt een gezamenlijke kans.</strong> Wanneer leveranciers en Rensa samen werken aan structurele ontsluiting via 2BA, sluit het aanbod aan op de vraag die nu al bestaat.</p>
+      <p><strong>De koplopers laten zien dat het kan.</strong> Een deel van de leveranciers in Rensa's assortiment dekt nu al 25 tot bijna 50% van hun artikelen met EPD- of LCA-data. Zij zijn ooit begonnen met één of twee productgroepen, niet met het hele assortiment in één keer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TWEE ROUTES =================== -->
+<section class="section" id="routes">
+  <div class="wrap">
+    <div class="eyebrow">Twee uitgangsposities</div>
+    <h2 class="section-title">Waar sta jij <em>nu</em>?</h2>
+    <p class="section-lead">Niet iedere leverancier begint op hetzelfde punt. Twee routes, afhankelijk van of er al data ligt of dat je nog moet starten. Klik op de tab die bij je past.</p>
+
+    <div class="routes-tabs">
+      <button class="route-tab active" onclick="showRoute('A', this)">
+        <div class="route-tab-label">Route A</div>
+        <div class="route-tab-title">Wij hebben al CO₂-, LCA- of EPD-data</div>
+      </button>
+      <button class="route-tab" onclick="showRoute('B', this)">
+        <div class="route-tab-label">Route B</div>
+        <div class="route-tab-title">Wij hebben nog geen of beperkte data</div>
+      </button>
+    </div>
+
+    <div class="route-panel active" data-route="A">
+      <div class="route-content">
+        <div class="route-intro">
+          <h4>Je hebt al data. Nu komt het op zichtbaarheid aan.</h4>
+          <p>De grootste winst zit niet meer in het maken van data, maar in het zorgen dat klanten er ook bij kunnen op het moment dat ze een keuze maken. Vaak komt jouw waardevolle data niet verder dan een PDF op de eigen website.</p>
+          <p>Met onderstaande stappen breng je bestaande data van plank naar praktijk.</p>
+        </div>
+        <div class="route-steps">
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="route-step-text"><strong>Lever data via 2BA aan</strong>Zo wordt jouw data direct bruikbaar in groothandelsystemen en klantenkanalen, zonder per afnemer apart te leveren.</div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="route-step-text"><strong>Houd documenten en velden actueel</strong>Controleer minimaal jaarlijks of EPD's nog geldig zijn en of velden in 2BA up-to-date staan.</div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="route-step-text"><strong>Maak duidelijk welke artikelen data hebben</strong>Klanten en groothandels willen filteren op data-beschikbaarheid. Markeer expliciet wat wel en niet onderbouwd is.</div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="route-step-text"><strong>Werk met Rensa aan zichtbaarheid</strong>Bespreek hoe jouw data het beste richting klanten naar buiten komt: via webshop, ERP-koppeling, offertes of klantgesprekken.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="route-panel" data-route="B">
+      <div class="route-content">
+        <div class="route-intro">
+          <h4>Start klein, start nu. Perfectie hoeft niet, beweging wel.</h4>
+          <p>Beginnen met EPD's of LCA's voelt vaak groot, maar het hoeft geen big-bang-project te zijn. De meeste leveranciers die nu voorop lopen, zijn ooit begonnen met één of twee productgroepen waar de klantvraag het sterkst was.</p>
+          <p>Onderstaande stappen helpen om praktisch te starten zonder eerst alles op orde te hoeven hebben.</p>
+        </div>
+        <div class="route-steps">
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            <div class="route-step-text"><strong>Kies je belangrijkste productgroepen</strong>Begin niet met het hele assortiment. Selecteer twee of drie productgroepen waar de klantvraag het sterkst is of waar je het meest verkoopt.</div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            <div class="route-step-text"><strong>Onderzoek wat haalbaar is</strong>Een externe EPD kost gemiddeld 500 tot 3000 euro per product en is vijf jaar geldig. Bekijk wat past bij je marge en volume.</div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            <div class="route-step-text"><strong>Vraag advies aan brancheorganisaties</strong>Techniek Nederland, 2BA en branchespecifieke koepels hebben routekaarten en kennis die je niet zelf hoeft uit te vinden.</div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            <div class="route-step-text"><strong>Bouw kennis intern op</strong>Beleg het thema bij minstens één persoon in je organisatie. Zonder eigenaar verzandt het in goede bedoelingen.</div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+            <div class="route-step-text"><strong>Trek samen op met Rensa</strong>Je hoeft het niet alleen te doen. Stem af welke producten prioriteit hebben vanuit klantvraag en hoe Rensa kan ondersteunen.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== WAT HET OPLEVERT =================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="eyebrow">Wat het oplevert</div>
+    <h2 class="section-title">Wat goede data jou <em>brengt</em>.</h2>
+    <p class="section-lead">Niet alleen iets voor de klant. CO₂-data ontsluiten levert leveranciers concrete voordelen op die voorbij compliance gaan.</p>
+
+    <div class="benefits">
+      <div class="benefit">
+        <div class="benefit-tag">Voordeel 01</div>
+        <h4>Relevanter bij grote klanten</h4>
+        <p>Grote installateurs en utiliteitsklanten kiezen steeds vaker voor leveranciers die data direct in hun inkoopproces kunnen leveren.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-tag">Voordeel 02</div>
+        <h4>Sterker in tenders en projecten</h4>
+        <p>Aanwezigheid van EPD's is in toenemende mate een harde eis. Wie het op orde heeft, kwalificeert. Wie het niet heeft, valt vroeg af.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-tag">Voordeel 03</div>
+        <h4>Duurzame producten zichtbaar</h4>
+        <p>Heb je een product dat duurzamer is dan de markt? Zonder data is dat een claim. Mét data is het een aantoonbaar voordeel.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-tag">Voordeel 04</div>
+        <h4>Voorbereid op regelgeving</h4>
+        <p>CSRD, Digital Product Passport en NMD komen dichterbij. Wie nu opbouwt, hoeft later geen paniekimplementatie te doen.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-tag">Voordeel 05</div>
+        <h4>Vertrouwen in de keten</h4>
+        <p>Transparante onderbouwing geeft afnemers het vertrouwen om jouw producten ook door te recommanderen aan eindklanten en architecten.</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 48px; display: flex; flex-wrap: wrap; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden;">
+      <div style="flex: 1 1 280px; padding: 30px 32px; background: var(--paper-warm);">
+        <div style="font-family: var(--body); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 14px;">De investering</div>
+        <p style="font-family: var(--body); font-size: 16px; line-height: 1.6; color: var(--ink-soft); margin: 0;">Een externe EPD kost gemiddeld <strong style="color: var(--ink);">500 tot 3.000 euro per product</strong> en is vijf jaar geldig. Aanleveren via 2BA is daarna grotendeels eenmalig werk. Je hoeft niet het hele assortiment in één keer te doen: beginnen met één of twee productgroepen kan al.</p>
+      </div>
+      <div style="flex: 1 1 280px; padding: 30px 32px;">
+        <div style="font-family: var(--body); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px;">De opbrengst</div>
+        <p style="font-family: var(--body); font-size: 16px; line-height: 1.6; color: var(--ink-soft); margin: 0;">Kwalificeren bij tenders die data verplichten, zichtbaar blijven bij de grote installateurs die nu het hardst groeien, en je duurzamere producten aantoonbaar maken in plaats van als losse claim. Één geldige EPD bedient vijf jaar lang elke afnemer in de keten.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CTA CLOSE =================== -->
+<section class="close" id="contact">
+  <div class="close-inner">
+    <div class="eyebrow" style="justify-content: center;">Tot slot</div>
+    <h2 class="close-title">Niets doen is geen <em>neutrale keuze</em>.</h2>
+    <p class="close-sub">Klanten vragen om betere productdata. Rensa wil dit samen met leveranciers eenvoudiger, betrouwbaarder en beter toegankelijk maken. Klein beginnen mag, samen optrekken werkt beter.</p>
+
+    <div class="cta-buttons">
+      <a href="mailto:Jhofland@rensafamily.company?subject=Contact%20opnemen%20met%20Rensa" class="cta-btn primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Neem contact op met Rensa
+      </a>
+      <a href="mailto:nlesterade@rensafamily.company?subject=Vraag%20over%20productdata" class="cta-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        Vragen over productdata
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer class="footer">
+  <div>Een initiatief van Rensa Family · Voor leveranciers en fabrikanten in de installatiebranche</div>
+  <div>Vragen? <a href="mailto:Jhofland@rensafamily.company">Jhofland@rensafamily.company</a> · Productdata: <a href="mailto:nlesterade@rensafamily.company">nlesterade@rensafamily.company</a></div>
+</footer>
+
+<script>
+function toggleBegrip(el) {
+  el.classList.toggle('open');
+}
+
+function showRoute(route, btn) {
+  document.querySelectorAll('.route-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.route-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelector(`.route-panel[data-route="${route}"]`).classList.add('active');
+}
+</script>
+
+</body>
+</html>
